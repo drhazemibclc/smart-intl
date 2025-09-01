@@ -1,0 +1,113 @@
+{
+    // ================================
+    // Formatter & Biome integration
+    // ================================
+    "editor.defaultFormatter": "biomejs.biome",
+    "[javascript]": { "editor.defaultFormatter": "biomejs.biome" },
+    "[typescript]": { "editor.defaultFormatter": "biomejs.biome" },
+    "[javascriptreact]": { "editor.defaultFormatter": "biomejs.biome" },
+    "[typescriptreact]": { "editor.defaultFormatter": "biomejs.biome" },
+    "[json]": { "editor.defaultFormatter": "biomejs.biome" },
+    "[jsonc]": { "editor.defaultFormatter": "biomejs.biome" },
+    "[css]": { "editor.defaultFormatter": "biomejs.biome" },
+    "[graphql]": { "editor.defaultFormatter": "biomejs.biome" },
+    "[prisma]": { "editor.defaultFormatter": "Prisma.prisma" },
+    "biome.configurationPath": "./biome.json",
+    "biome.enabled": true,
+
+    // ================================
+    // TypeScript SDK
+    // ================================
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "typescript.enablePromptUseWorkspaceTsdk": true,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+
+    // ================================
+    // Format & Actions
+    // ================================
+    "editor.formatOnSave": false,
+    "editor.formatOnPaste": false,
+    "editor.formatOnType": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll.ts": "explicit",
+        "source.fixAll.biome": "explicit",
+        "source.organizeImports.biome": "explicit",
+        "source.removeUnusedImports": "explicit",
+        "source.addMissingImports.ts": "explicit"
+    },
+
+    // ================================
+    // Editor / UX
+    // ================================
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": true,
+    "editor.wordWrap": "off",
+    "editor.minimap.enabled": true,
+    "editor.cursorSmoothCaretAnimation": "explicit",
+    "editor.cursorBlinking": "smooth",
+    "editor.renderWhitespace": "all",
+    "editor.renderControlCharacters": true,
+    "editor.showUnused": true,
+    "editor.codeLens": true,
+    "editor.inlineSuggest.enabled": true,
+
+    // ================================
+    // Emmet & HTML/React
+    // ================================
+    "emmet.showExpandedAbbreviation": "never",
+    "emmet.includeLanguages": {
+        "javascript": "javascriptreact",
+        "typescript": "typescriptreact"
+    },
+
+    // ================================
+    // Files & Exclude
+    // ================================
+    "files.exclude": {
+        "**/node_modules": true,
+        "**/.git": true,
+        "**/.DS_Store": true,
+        "**/.turbo": true,
+        "**/dist": true,
+        "**/.next": true
+    },
+    "files.autoSave": "off",
+    "prisma.enableDiagnostics": true,
+
+    // ================================
+    // Suggestions & IntelliSense
+    // ================================
+    "editor.quickSuggestions": { "other": true, "comments": false, "strings": true },
+    "editor.suggestSelection": "first",
+    "editor.suggest.showIcons": true,
+    "editor.suggest.localityBonus": true,
+    "editor.parameterHints.enabled": true,
+    "editor.hover.enabled": true,
+    "editor.wordBasedSuggestions": "allDocuments",
+    "editor.snippetSuggestions": "top",
+
+    // ================================
+    // Git Integration
+    // ================================
+    "git.enableSmartCommit": true,
+    "git.autofetch": true,
+    "git.confirmSync": false,
+
+    // ================================
+    // Next.js / React helpers
+    // ================================
+    "WillLuke.nextjs.addTypesOnSave": true,
+    "WillLuke.nextjs.hasPrompted": true,
+
+    // ================================
+    // Accessibility / UX Enhancements
+    // ================================
+    "workbench.colorTheme": "Default Dark+",
+    "workbench.iconTheme": "vscode-icons",
+    "workbench.editor.enablePreview": false,
+    "workbench.startupEditor": "newUntitledFile",
+    "window.zoomLevel": 0,
+    "breadcrumbs.enabled": true,
+    "explorer.openEditors.visible": 9
+}

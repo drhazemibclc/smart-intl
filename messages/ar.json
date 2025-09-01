@@ -1,0 +1,117 @@
+{
+    "HomePage": {
+        "apiStatus": {
+            "title": "حالة النظام",
+            "checking": "جاري التحقق من حالة النظام...",
+            "healthy": "جميع الأنظمة تعمل بشكل صحيح.",
+            "unhealthy": "بعض الخدمات تواجه مشاكل."
+        },
+        "hero": {
+            "title": "مرحبا بكم في سمارت كلينك",
+            "subtitle": "رعاية الأطفال بسهولة"
+        }
+    },
+    "Language": {
+        "en": "الإنجليزية",
+        "ar": "العربية"
+    },
+    "Header": {
+        "navHome": "الرئيسية",
+        "navFeatures": "المميزات",
+        "navTestimonials": "آراء العملاء",
+        "navContact": "اتصل بنا",
+        "navLogin": "تسجيل الدخول",
+        "navSignup": "إنشاء حساب"
+    },
+    "HeroSection": {
+        "headline": "إدارة شاملة لعيادة الأطفال",
+        "subheadline": "قم بتنظيم المواعيد، وتتبع التطعيمات، وإدارة رعاية المرضى بسهولة."
+    },
+    "FeaturesSection": {
+        "title": "مميزات العيادة",
+        "appointments": "جدولة مواعيد ذكية",
+        "records": "سجلات مرضى آمنة",
+        "immunizations": "تتبع التطعيمات",
+        "roles": "صلاحيات حسب الدور",
+        "billing": "وحدة الفواتير (اختياري)"
+    },
+    "TestimonialsSection": {
+        "title": "آراء الأطباء والأهالي",
+        "testimonial1": "العيادة الذكية غيرت طريقة إدارتنا لبيانات المرضى!",
+        "testimonial2": "الحجز والتذكير أصبحا أسهل بكثير."
+    },
+    "FinalCTA": {
+        "headline": "هل أنت مستعد لتطوير عيادتك للأطفال؟",
+        "button": "ابدأ الآن"
+    },
+    "Footer": {
+        "rights": "© 2025 العيادة الذكية. جميع الحقوق محفوظة.",
+        "privacy": "سياسة الخصوصية",
+        "terms": "شروط الاستخدام"
+    },
+    "common": {
+        "loading": "جاري التحميل...",
+        "connected": "متصل",
+        "disconnected": "غير متصل"
+    },
+    "Auth": {
+        "login": "تسجيل الدخول ",
+        "register": "تسجيل",
+        "logout": "تسجيل الخروج",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة المرور",
+        "username": "اسم المستخدم",
+        "loginLoading": "جاري تحميل تسجيل الدخول",
+        "registerLoading": "جاري تحميل التسجيل",
+        "loginError": "خطأ في تسجيل الدخول",
+        "registerError": "خطأ في التسجيل",
+        "networkError": "خطأ في الشبكة",
+        "emailInvalid": "البريد الإلكتروني غير صالح",
+        "passwordRequired": "كلمة المرور مطلوبة",
+        "usernameRequired": "اسم المستخدم مطلوب",
+        "passwordRequirements": {
+            "length": "الطول",
+            "uppercase": "أحرف كبيرة",
+            "lowercase": "أحرف صغيرة",
+            "number": "الرقم"
+        },
+        "autoLoginFailed": "فشل تسجيل الدخول التلقائي",
+        "togglePassword": "تبديل كلمة المرور",
+        "dontHaveAccount": "ليس لدي حساب",
+        "alreadyHaveAccount": "لدي حساب بالفعل",
+        "loginDescription": "وصف تسجيل الدخول",
+        "registerDescription": "وصف التسجيل",
+        "emailPlaceholder": "البريد الإلكتروني (عنصر نائب)",
+        "usernamePlaceholder": "اسم المستخدم (عنصر نائب)",
+        "passwordPlaceholder": "كلمة المرور (عنصر نائب)",
+        "forgotPassword": "نسيت كلمة المرور",
+        "loginWithGoogle": "تسجيل الدخول باستخدام جوجل",
+        "registerWithGoogle": "تسجيل الدخول باستخدام جوجل"
+    },
+    "PatientRecord": {
+        "clinicName": "العيادة الذكية لرعاية الأطفال",
+        "clinicDescription": "قم بتحميل وإدارة سجلات المرضى بشكل آمن.",
+        "uploadNewRecord": "تحميل سجل مريض جديد",
+        "patientName": "اسم المريض",
+        "patientNamePlaceholder": "مثال: أحمد محمد",
+        "fileUpload": "الملف المطلوب تحميله",
+        "uploadRecord": "تحميل السجل",
+        "uploading": "جاري التحميل...",
+        "uploadSuccess": "تم تحميل الملف وحفظ السجل بنجاح!",
+        "uploadError": "فشل التحميل",
+        "validationError": "يرجى تقديم اسم المريض وتحديد ملف.",
+        "unknownError": "حدث خطأ غير معروف أثناء التحميل.",
+        "patientRecords": "سجلات المرضى",
+        "searchPlaceholder": "ابحث في السجلات...",
+        "loadingRecords": "جاري تحميل السجلات...",
+        "errorLoadingRecords": "خطأ في تحميل السجلات. يرجى المحاولة مرة أخرى.",
+        "noRecordsFound": "لم يتم العثور على سجلات.",
+        "noMatchingRecords": "لم يتم العثور على سجلات مطابقة.",
+        "fileType": "نوع الملف",
+        "uploadDate": "تاريخ التحميل",
+        "actions": "الإجراءات",
+        "download": "تحميل",
+        "delete": "حذف",
+        "deleteConfirm": "هل أنت متأكد أنك تريد حذف هذا السجل؟"
+    }
+}
